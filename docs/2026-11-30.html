@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-11-30</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-11-30（一）</a><nav class="days"><a href="2026-11-29.html">← 2026-11-29</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報｜2026-11-30</h1>
+<p>今天 Trending 日榜、週榜幾乎都是已報過或建立超過 30 天的專案。近 3 天星數衝高的搜尋結果，大多是同一天建立、0 fork 的 Windows 破解／空殼倉庫，以及「VCC 刷卡教學」類垃圾倉庫，已排除。WordPress 相關搜尋近期沒有新的、非 exploit 的產品型 repo，所以今天沒有獨立的 WP 則，WP 角度併入第 1、3 則。</p>
+<h2>1. 託管式「會睡覺、可分支」的 Postgres（Neon 的社群延續版）</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/Zabaca/peat（建立：2026-11-18">https://github.com/Zabaca/peat（建立：2026-11-18</a>）</li>
+<li>來源重點：Neon 開源版停止跟進 Postgres 新版後，Peat 把它延續到 Postgres 18／19，並附 Kubernetes operator。支援閒置縮到零、秒級分支與時間點還原。Apache-2.0，約 129 星，11-29 仍有推送。作者實測分支約 3 秒，對照自組方案約 16 秒。</li>
+<li>為什麼值得做：接案與 WP／WooCommerce 工作室每個客戶都要 staging 與還原點，自組 DB 的分支與快照很費工。</li>
+<li>產品構想：小型工作室用的「每個客戶一個可分支資料庫」託管服務，在客戶改版前一鍵分支、出事時還原到某一分鐘。按資料庫與儲存量計費。專案很新，要明講目前是社群 fork。</li>
+<li>難度與切入點：高。先做單一叢集、單一客戶的 staging 分支流程，不做多租戶市集。</li>
+</ul>
+<h2>2. 命令列 Agent 的背景任務與「要你拍板才打擾」中台</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/KKKKhazix/agent-autoloop（建立：2026-11-03">https://github.com/KKKKhazix/agent-autoloop（建立：2026-11-03</a>）</li>
+<li>來源重點：零外部依賴的調度內核，讓 Claude Code、Codex 這類 CLI Agent 在背景接事件、跟進到底。只有拿不準時才把卡片推到飛書、釘釘、Slack、Discord 等請你決定，等待期間不占進程、不耗 token。MIT，約 6800 星、1270 fork，11-29 有 v1.10.6。</li>
+<li>為什麼值得做：一人公司想讓 Agent 夜間處理客服信、報表、更新檢查，但不想整天盯終端。</li>
+<li>產品構想：做「給非工程師的審核收件匣」：任務由 Agent 跑，遇到刪資料、花錢、對外寄信這類動作才出一張卡，核准後繼續。託管版處理通知通道、紀錄與誰核准過。按月計費。</li>
+<li>難度與切入點：中。先支援一種 Agent 與 LINE／Email 兩種通知，不做通用插件市集。</li>
+</ul>
+<h2>3. Agent 程式碼的 token 成本優化顧問（量測先行）</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/nagisanzenin/nonhuman（建立：2026-11-24">https://github.com/nagisanzenin/nonhuman（建立：2026-11-24</a>）</li>
+<li>來源重點：一份約 700 token 的「Agent 優先」技能，主張代理寫的程式主要給代理讀，去掉註解與贅述。作者在 16 個 SWE-Bench Pro 留出任務上回報計費成本降 18%～23%。MIT，約 96 星。數字是作者自測，需自行驗證。</li>
+<li>為什麼值得做：工作室用 Agent 做 WP 外掛與客製開發，帳單隨 Agent 呼叫次數成長，卻沒人知道哪些規則真的省錢。</li>
+<li>產品構想：不賣技能本身，賣「在你自己的 repo 與任務上 A/B 跑一遍」的成本報告：同一批任務套用／不套用規則，比較計費 token、通過率與回退次數。報告標明樣本數。按次或按月計費。</li>
+<li>難度與切入點：中。先支援一種 Agent、固定十來個任務，不做通用評測平台。</li>
+</ul>
+<h2>4. iOS 模擬器檔案拖放進 Finder，QA 外包的小工具包</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/rxliuli/sim-drop（建立：2026-11-16">https://github.com/rxliuli/sim-drop（建立：2026-11-16</a>）</li>
+<li>來源重點：在 Finder 側邊欄顯示已啟動的 iOS 模擬器，可拖放檔案進出 Photos 與 Downloads，也能從終端機 cp。macOS 15 以上，已簽章公證，GPL-3.0，約 64 星。Show HN 約 64 分。</li>
+<li>為什麼值得做：App 與 WooCommerce 行動版的測試常要反覆塞入測試圖片、設定檔，目前多靠 simctl 指令。</li>
+<li>產品構想：不複製它，改做「測試素材包管理」：把一個客戶的測試圖片、假訂單檔、設定檔存成可一鍵灌入模擬器的情境。團隊共用、按席次計費。授權為 GPL，自家產品要避免直接併入其程式碼。</li>
+<li>難度與切入點：中低。先做一個情境、一種模擬器，不做真機。</li>
+</ul>
+<h2>5. 把 Agent 關進輕量虛擬機的「客戶專屬沙盒」</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/Lee-xeo/Claude-Cage（建立：2026-10-31">https://github.com/Lee-xeo/Claude-Cage（建立：2026-10-31</a>）</li>
+<li>來源重點：為 Claude 特化的輕量虛擬機，主打阻斷網路外洩，支援多帳號管理、遠端部署與行動端操控。MIT，約 9400 星、1080 fork，11-27 有 v0.2.2。星數成長很快，採用前宜自行核對真實使用量。</li>
+<li>為什麼值得做：接案時讓 Agent 直接碰客戶的程式碼與金鑰，客戶最常問「資料會不會被送出去」。</li>
+<li>產品構想：把「這個客戶的任務只在這個沙盒跑、網路只開白名單」包成服務並附出網紀錄，交付時給客戶看。按沙盒小時計費。不保證零風險，只提供可檢查的紀錄。</li>
+<li>難度與切入點：中高。先做單一客戶、單一 Agent、固定白名單網域。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
