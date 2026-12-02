@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-12-02</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-12-02（三）</a><nav class="days"><a href="2026-12-01.html">← 2026-12-01</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報｜2026-12-02</h1>
+<p>今天 Trending 日榜、週榜都是已報過的專案，或建立超過 30 天、近 14 天也沒有明顯大版本的老牌專案，沒有採用。近 14 天新建且星數超過 1000 的名單，沒有未報過的項目。近 3 天星數衝高的名單裡，大量是灌星的 Windows 下載器、音效外掛破解與交易機器人，已排除。exploit／PoC 不當產品來源。WordPress 搜尋裡，新的非 exploit repo 星數仍低，WP 留 2 則，並標明 traction。</p>
+<h2>1. Agent 寫的對外訊息，先在預覽裡改完再送出</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/raine/draftmux（建立：2026-11-10">https://github.com/raine/draftmux（建立：2026-11-10</a>）</li>
+<li>來源重點：Show HN（2026-12-01，約 196 分）。給 Agent 起草的 GitHub、Slack、富文字訊息一個編輯器，旁邊即時預覽送出去的樣子，可從既有 session 接手。MIT，約 135 星、7 fork。官網 <a href="https://draftmux.raine.dev/">https://draftmux.raine.dev/</a></li>
+<li>為什麼值得做：工作室用 Agent 寫客戶週報、上線說明或 Slack 更新時，在聊天視窗裡改很痛苦，送出前也看不出排版。</li>
+<li>產品構想：託管「送出前的修稿台」。先接一種目的地（Slack 或 Email），Agent 交出草稿，人在預覽裡改，再由人按送出。按席次計費。不要把 Draftmux 收成閉源轉售。</li>
+<li>難度與切入點：低中。先做一種目的地、一種預覽、人工按送出。</li>
+</ul>
+<h2>2. 給 coding agent 認領的看板，不用再買一套 Jira</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/sherwinvishesh/clara（建立：2026-11-26">https://github.com/sherwinvishesh/clara（建立：2026-11-26</a>）</li>
+<li>來源重點：軟體團隊與 coding agent 共用的專案管理。看板是 repo 裡的 Markdown；人用命令列與網頁，agent 用 MCP 認領工單，在自己的 git worktree 開工，再交回審查。Apache-2.0，約 556 星、146 fork。官網 <a href="https://sherwinvishesh.github.io/clara/">https://sherwinvishesh.github.io/clara/</a></li>
+<li>為什麼值得做：小團隊已經讓 Agent 寫程式，工單卻還在另一個系統，Agent 看不到「這張誰在做」。</li>
+<li>產品構想：託管團隊版：登入、權限、審查通知，資料仍可匯出成 repo 裡的 Markdown。按席次計費。會管 git 的人繼續自架。</li>
+<li>難度與切入點：中。先做一個 repo、一種看板。Agent 只能認領與交回，不能直接合併。</li>
+</ul>
+<h2>3. 任務、行事曆、收件匣與 Agent 放在同一塊桌面</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/firecrawl/yoji（建立：2026-11-27">https://github.com/firecrawl/yoji（建立：2026-11-27</a>）</li>
+<li>來源重點：Firecrawl 的桌面工作台。鍵盤任務清單、工作時段行事曆、選單列顯示現在與下一件事；Slack 與 Asana 進同一個收件匣，Agent 對話排在旁邊，發布前會先問。資料放在使用者自己的 Convex。Apache-2.0，約 432 星、42 fork。作者標明仍早期。</li>
+<li>為什麼值得做：接案者的待辦、客戶信、Agent 對話散在三個視窗，漏掉的是「現在該做哪一件」。</li>
+<li>產品構想：不要重做整套桌面 App。做給一人工作室的託管收件匣：今天三件事、一封客戶來信、Agent 等你拍板的那一則，放在同一頁。按人計費，資料可匯出。</li>
+<li>難度與切入點：中。先接一種信箱、一種「待核准」，不做完整行事曆。</li>
+</ul>
+<h2>4. 交站前的設計門檻，不要再交一頁 AI 模板</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/mocasus/unprompted（建立：2026-11-29">https://github.com/mocasus/unprompted（建立：2026-11-29</a>）</li>
+<li>來源重點：給 AI coding agent 的網頁設計引擎與 anti-slop 檢查。6 種符合 WCAG 的版型、Tailwind v4 與 shadcn 匯出、25 條命令列規則，以及 MCP。MIT，約 503 星，但只有 3 個 fork，星數與實際使用可能有落差，採用前宜看 live studio，不要只看星數。官網 <a href="https://mocasus.github.io/unprompted/">https://mocasus.github.io/unprompted/</a></li>
+<li>為什麼值得做：用 Agent 交行銷頁或活動頁的工作室，客戶一眼就看出「又是同一種卡片排版」。</li>
+<li>產品構想：交站前的設計檢查。給一個預覽網址，回「哪幾條不像人工、哪幾條過不了對比」，通過才標成可交付。按站計費。規則跑在客戶的預覽站，不把整站拿去訓練。</li>
+<li>難度與切入點：中低。先做 10 條看得到的規則與一份報告，不做自動改版。</li>
+</ul>
+<h2>5. 上線前的「會不會被 AI 提到」修正清單</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/wespreadjam/openaeo（建立：2026-11-29">https://github.com/wespreadjam/openaeo（建立：2026-11-29</a>）</li>
+<li>來源重點：開源 AEO。目標是產品在 ChatGPT、Claude、Gemini、Perplexity 被問到時，有機會被提到。含一支給 coding agent 跑的稽核，以及方法與案例。MIT，約 630 星、61 fork。不需要 API 金鑰。</li>
+<li>為什麼值得做：客戶開始問「問 AI 時會不會出現我們」，但還付不起一整年的能見度平台，要的是這一頁該改什麼。</li>
+<li>產品構想：不要再做排名儀表板。交一份有排序的修正清單：哪一頁缺了可被引用的事實、哪一段只有形容詞。人改完再測一次。按次計費，不保證被推薦。</li>
+<li>難度與切入點：中低。先做 8 個固定問句、一頁服務頁、一份清單。</li>
+</ul>
+<h2>6. 【WP】商品圖就地做出景深，不必上傳影片</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/antfu/img-auto-parallax（建立：2026-11-30">https://github.com/antfu/img-auto-parallax（建立：2026-11-30</a>）</li>
+<li>來源重點：把一般圖片換成可在裝置上做景深與視差的 Web Component，不靠伺服器轉檔。MIT，約 573 星、17 fork。示範站 <a href="https://img-auto-parallax.vercel.app">https://img-auto-parallax.vercel.app</a></li>
+<li>為什麼值得做：Woo 商品頁想要「圖片會動」，現在多半要拍影片，或裝很重的滑桿外掛，手機上又慢。</li>
+<li>產品構想：一個 Woo 商品圖區塊。店家沿用現有商品圖，前台在買家裝置上做輕量視差，不做雲端轉檔。預設可關，並尊重系統的減少動態。按站計費，或上架成免費外掛加進階版型。嵌入時保留 MIT 聲明。</li>
+<li>難度與切入點：低中。先做單一商品圖、一種視差，不做全站每張圖都動。</li>
+</ul>
+<h2>7. 【WP】多通路訂單的揀貨出貨台</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/KamilMatysikAI/kompletor（建立：2026-11-22">https://github.com/KamilMatysikAI/kompletor（建立：2026-11-22</a>）</li>
+<li>來源重點：波蘭小團隊的開源訂單與出貨系統，接 WooCommerce 與兩個外部商城。下單就預留庫存、缺貨提醒、依快遞收件時間排揀貨、列印訂單卡。作者寫明是自用的出貨台替代。AGPL-3.0，約 9 星、0 fork，traction 很低，當流程參考，不要當已經驗證的產品。</li>
+<li>為什麼值得做：同時有官網 Woo 與蝦皮、momo 的店，下午卡的常常不是改價，而是哪一箱要先給黑貓。</li>
+<li>產品構想：不要把 AGPL 程式收進來賣。自寫一個出貨台：訂單從 Woo 與一個外部商城匯入，顯示收件時段，列印揀貨單。價格與庫存同步不做。按店計費。</li>
+<li>難度與切入點：中高。先做 Woo 加一個商城的唯讀訂單、一種揀貨單，不自動叫車。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
