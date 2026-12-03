@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-12-03</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-12-03（四）</a><nav class="days"><a href="2026-12-02.html">← 2026-12-02</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報｜2026-12-03</h1>
+<p>今天 Trending 日榜、週榜沒有未報過、且建立在 30 天內的專案；老牌專案近 14 天也沒有採用等級的大版本。近 14 天新建且星數超過 1000 的名單，沒有未報過的項目。近 3 天星數榜大量是灌星的破解、遊戲外掛與交易機器人，已排除。在 Windows 上虛擬化 macOS 的專案涉及授權，不當產品來源。exploit／PoC 不當產品來源。Show HN 上的開源 DAW 已在 12 月 1 日報過，今天不重複。WordPress 新的非 exploit repo 星數仍低，WP 留 1 則，並標明 traction。</p>
+<h2>1. Agent 要的商品模型，不必再裝一整套 Blender</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/wrong-nebula/forma（建立：2026-12-02">https://github.com/wrong-nebula/forma（建立：2026-12-02</a>）</li>
+<li>來源重點：近 3 天新建。純 Rust 的 headless 3D 引擎，給 AI agent 用 CLI、WASM 與 MCP 做 mesh、布林與預覽，想取代 headless Blender 與易碎的 bpy。MIT，約 650 星、49 fork。建立不到兩天，星數衝很快，採用前先自己跑過 CLI，不要只看星數。</li>
+<li>為什麼值得做：電商與接案工作室要盒子、瓶子、簡單組合的預覽圖，現在得裝近 1GB 的 Blender，再叫 agent 寫腳本，常常跑壞。</li>
+<li>產品構想：託管「一句描述 → 預覽圖與可下載模型」。先做盒子、瓶子、簡單組合，人確認後才匯出。按次計費。不要把 Forma 收成閉源轉售；引擎可自架，託管賣的是佇列、預覽與權限。</li>
+<li>難度與切入點：中。先一種形體、一種預覽、人工確認。</li>
+</ul>
+<h2>2. 一句話交一支品牌短片，畫面和聲音一起出</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/JamesDimachkie/make-the-film（建立：2026-11-29">https://github.com/JamesDimachkie/make-the-film（建立：2026-11-29</a>）</li>
+<li>來源重點：近 3 天星數衝高的 agent skill。給 coding agent 用程式做出有對軌聲音的短片與動態畫面，不是剪既有影片。Apache-2.0，約 326 星、18 fork。本體是一份技能說明，不是完整剪輯 App。</li>
+<li>為什麼值得做：品牌要 15 秒社群片，找剪輯要等；一般生成影片又對不準品牌色與字幕。</li>
+<li>產品構想：接案用的「一句話短片」。客戶給一句、一個比例、品牌色，人先看分鏡再渲染。按支計費。技能繼續開源，賣的是審片與成片交付，不要把 SKILL.md 包成閉源。</li>
+<li>難度與切入點：中低。先 9:16、一種畫風、人工審片。</li>
+</ul>
+<h2>3. Agent 做完就推到 LINE，不必再盯終端</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/xuliang2024/wechat-notify-agent（建立：2026-11-30">https://github.com/xuliang2024/wechat-notify-agent（建立：2026-11-30</a>）</li>
+<li>來源重點：自架的企業微信與個人微信通知閘道，一條 HTTP 讓 agent、CI 與腳本推到手機，定位是 Server醬／PushPlus 的開源替代。MIT，約 257 星、37 fork。體驗站 <a href="https://botcall.me">https://botcall.me</a></li>
+<li>為什麼值得做：台灣工作室的 agent 跑完部署或客服草稿，人還在看終端。微信閘道在台灣用不順。</li>
+<li>產品構想：自寫一條 LINE 官方帳號通知。Agent 或 CI 打一條 HTTP，推到自己的 LINE，失敗可重試，夜間可靜音。按則計費，或提供自架。不要搬這個 repo 的微信實作去賣，也不要做非官方微信協議。</li>
+<li>難度與切入點：低。先純文字、一個官方帳號、人工開關。</li>
+</ul>
+<h2>4. 官方帳號的客服看板，不要用非官方協議掛聊天</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/matheusmongarde/zapflow（建立：2026-12-02">https://github.com/matheusmongarde/zapflow（建立：2026-12-02</a>）</li>
+<li>來源重點：把 WhatsApp 做成可自架的 CRM：客服、Kanban、Pix、行事曆與 agent。MIT，約 253 星、72 fork。README 同時提到 QR 連結與官方 API。</li>
+<li>為什麼值得做：台灣小店的詢問在 LINE 官方帳號，成交卻記在記事本。用非官方方式掛 WhatsApp 會被封，不能當產品基礎。</li>
+<li>產品構想：只用 LINE Messaging API 的收件匣。一則訊息進看板，可約一個時段，agent 只能擬稿，人按了才送出。按店計費。不接 QR，不模擬 WhatsApp Web。</li>
+<li>難度與切入點：中。先收訊、一個看板、一種預約，不做金流。</li>
+</ul>
+<h2>5. 團隊的 MCP 先掛成唯讀目錄，再談能不能寫</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/openai/mcpfs（建立：2026-12-01">https://github.com/openai/mcpfs（建立：2026-12-01</a>）</li>
+<li>來源重點：OpenAI 的開發者示範。把一個或多個 MCP server 掛成唯讀檔案系統，用一般 Unix 工具讀 resource，把工具跑成 shell 指令。Apache-2.0，約 91 星、5 fork。作者寫明不是 production ready，只掛你信任的 server。</li>
+<li>為什麼值得做：團隊讓 agent 接一堆 MCP，分不清哪個工具能動到生產資料。</li>
+<li>產品構想：託管「核准過的 MCP 目錄」。每個工具要人開權限，預設唯讀，寫入另開一張核准。按席次計費。不要把這個示範原樣拿去當正式掛載。</li>
+<li>難度與切入點：中。先一個 MCP、唯讀、一張核准單。</li>
+</ul>
+<h2>6. Logo 與線稿轉成可編輯 SVG，同一設定要同一結果</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/dqev/rustorizer（建立：2026-11-30">https://github.com/dqev/rustorizer（建立：2026-11-30</a>）</li>
+<li>來源重點：近 3 天新建。用 Rust 把 PNG、JPEG、WebP 轉成可編輯 SVG，命令列、瀏覽器與 HTTP API 同一條路徑，作者強調同一輸入與設定要得到同一輸出。MIT，約 317 星、18 fork。</li>
+<li>為什麼值得做：印刷廠、招牌店與電商收到的常常是客戶傳的手機截圖。每次用不同線上工具轉，路徑不一樣，改一個字就要重做。</li>
+<li>產品構想：上傳一張圖，預覽 SVG，人確認後下載。同一設定鎖住，方便重跑。按張計費。不要把程式收成閉源轉售；自架的人繼續用開源版。</li>
+<li>難度與切入點：低中。先 PNG、一種預覽、人工下載。</li>
+</ul>
+<h2>7. 【WP】正式站內容拉下來改，合併時不要蓋掉新訂單</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/brimleylabs/branchline（建立：2026-11-08">https://github.com/brimleylabs/branchline（建立：2026-11-08</a>）</li>
+<li>來源重點：WordPress 資料庫的版本控制。每個環境是一個分支，底層用 Dolt 做三方合併，並補上 WordPress 資料列的語意。GPL-2.0，約 5 星、1 fork，traction 很低，當問題定義，不要當已經驗證的產品。</li>
+<li>為什麼值得做：改正式站的文章、商品說明時，整庫匯入匯出容易蓋掉這幾天客戶新下的單與新會員。</li>
+<li>產品構想：自寫一個內容分支。只拉文章、頁面、商品描述，不拉訂單與會員。改完產出差異，人按了才合併。按站計費。不要把 GPL 程式收進閉源外掛。</li>
+<li>難度與切入點：中高。先文章與頁面、一種差異、人工合併。訂單不進分支。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
