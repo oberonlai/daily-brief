@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-12-06</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-12-06（日）</a><nav class="days"><a href="2026-12-05.html">← 2026-12-05</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報｜2026-12-06</h1>
+<p>今天來源：GitHub Trending（日／週，只留近 30 天或有明確新意的專案）、Search 近 3 天新建與近 14 天較高星、Hacker News Show HN。老牌專案與 exploit／PoC 已略過。共 7 則（非 WP 6 則、WP 1 則）。</p>
+<h2>1. 自有攝影機的白話事件搜尋</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/seeARMS/keystone（建立">https://github.com/seeARMS/keystone（建立</a> 2026-12-01）</li>
+<li>來源重點：給 UniFi Protect 的開源虛擬 AI Key。用自己的電腦跑模型，取代原廠要價數百美元的 AI Key／AI Port，做到白話搜尋、事件描述，以及第三方攝影機的智慧偵測。</li>
+<li>為什麼值得做：店家、倉儲、社區已經有攝影機，但「昨晚門口發生什麼」仍要人工翻時段。原廠 AI 硬體太貴，中小場域買不起。</li>
+<li>產品構想：只處理客戶自己設備、自己網路的事件搜尋月費服務。用白話問「昨天三點後有沒有人在櫃台」，結果推到 LINE。不碰別人的畫面，也不做暗中監控。</li>
+<li>難度與切入點：中高。先只支援一種常見錄影系統、一種行業（零售門市），把搜尋和 LINE 摘要做穩，硬體辨識先不做。</li>
+</ul>
+<h2>2. 內部營運終端（單一執行檔）</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/vercel-labs/tui（建立">https://github.com/vercel-labs/tui（建立</a> 2026-12-05）</li>
+<li>來源重點：Vercel Labs 的實驗專案。用 TypeScript 寫終端介面，同一份程式可在 Node 跑，也能編成一個原生執行檔。負責按鍵、貼上、滑鼠和畫面更新。</li>
+<li>為什麼值得做：倉庫、客服、門市主管不想開瀏覽器後台，但現成 CLI 又太難。終端工具以前要會 Rust 或 Go 才做得動。</li>
+<li>產品構想：把訂單、庫存、客服佇列包成一支免安裝的營運終端，給現場人員用方向鍵操作。按席次收費，更新時換檔即可。</li>
+<li>難度與切入點：中低。先做一個行業的三個畫面（待出貨、缺貨、今日異常），用現成 API 餵資料，不自建整套後台。</li>
+</ul>
+<h2>3. 診所一站式系統（LINE 版）</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/matheusmongarde/pulse（建立">https://github.com/matheusmongarde/pulse（建立</a> 2026-12-05）</li>
+<li>來源重點：開源診所系統，可跑在自己的電腦或 VPS。同一套裡有預約與訂金、櫃檯收銀、病歷、WhatsApp AI、財務、CRM 和診所網站。</li>
+<li>為什麼值得做：台灣小診所、醫美、物治所的預約和提醒仍大量靠 LINE 人工回，現成系統又貴又綁約。</li>
+<li>產品構想：台灣在地化的診所作業月租。LINE 預約與提醒、訂金、櫃檯，結束後給老闆一份當日摘要。病歷只留診所自己的伺服器。</li>
+<li>難度與切入點：中。先做「預約＋訂金＋LINE 提醒」，病歷和 3D 身體圖後做。先賣給單一科別的 1–3 人工作室。</li>
+</ul>
+<h2>4. 實景掃描轉可編輯 3D</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/hinderling/splat-to-model（建立">https://github.com/hinderling/splat-to-model（建立</a> 2026-11-29）</li>
+<li>來源重點：把實景 3D Gaussian Splat 轉成可在 Blender 裡編輯、打光、檢查淨空的模型。原始 splat 好看，但不能改家具、開門或做施工模擬。</li>
+<li>為什麼值得做：房仲、室內設計、展場需要「看得到、改得動」的空間，不是一顆不能編輯的點雲。</li>
+<li>產品構想：手機或相機掃描後，幾天內交付可編輯的空間模型。按案計費，附前後對照，給設計公司改配置、給房東看動線。</li>
+<li>難度與切入點：中高。先做空屋與小商空，不接複雜工地。交付格式固定為 Blender 檔加幾張靜態圖，人工複核淨空。</li>
+</ul>
+<h2>5. 課程與讀書會的同步放映室</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/liu-qingyuan/together-cinema（建立">https://github.com/liu-qingyuan/together-cinema（建立</a> 2026-11-23）</li>
+<li>來源重點：可自架的同步放映室，支援共享片庫、彈幕和語音。有專案網站和 Docker 部署說明。</li>
+<li>為什麼值得做：線上課程、讀書會、團隊評片需要「同一秒看到同一段」，現成會議軟體的畫面分享又延遲又不能回放同一進度。</li>
+<li>產品構想：給補習班、企業內訓、讀書會的同步教室。只放講師自有或已授權的教材，房間按場次計費，結束後留下重點彈幕。</li>
+<li>難度與切入點：中低。先做「一個房間、一份自有影片、聊天」，不要做公開片庫。用邀請連結進房，避免變成盜版平台。</li>
+</ul>
+<h2>6. 給非工程師的家庭網路儀表板</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/huladabang/luci-theme-maofan（建立">https://github.com/huladabang/luci-theme-maofan（建立</a> 2026-12-02）</li>
+<li>來源重點：OpenWrt／ImmortalWrt 的現代主題，附家庭網路儀表板。建立兩天已有四百多星，代表「路由器後台太醜、太難」是真痛點。</li>
+<li>為什麼值得做：家裡誰在吃流量、小孩該不該斷網、訪客 Wi-Fi 怎麼開，家長看不懂 LuCI。</li>
+<li>產品構想：預先刷好的家用路由，或遠端代管的家庭網路面板。家長用手機看裝置、設時段、開訪客網路，按戶月租。</li>
+<li>難度與切入點：中。先支援一種常見可刷機路由器，只做三個功能：裝置名單、時段、訪客。不要碰電信商數據機的封閉韌體。</li>
+</ul>
+<h2>7. 【WP】WordPress 退役與靜態封存</h2>
+<ul>
+<li>GitHub：<a href="https://github.com/ulfben/wp-static-archive（建立">https://github.com/ulfben/wp-static-archive（建立</a> 2026-12-03）</li>
+<li>來源重點：把 WordPress 收成可重現、可驗證的靜態 HTML，修舊內容並保留原本網址。給「不想再養 PHP，但網站不能消失」的站。</li>
+<li>為什麼值得做：很多公司官網和舊活動站幾乎不更新，卻仍在付主機、外掛和安全修補。直接關掉又會斷連結、傷 SEO。</li>
+<li>產品構想：給代理商的「WP 退役」服務。掃描整站、輸出靜態檔、保留原 URL、附一份可核對的封存報告，之後用便宜的靜態主機託管。</li>
+<li>難度與切入點：中低。先接不再有會員登入、購物車的內容站。有表單或會員的站先不接，避免封存後功能半殘。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
