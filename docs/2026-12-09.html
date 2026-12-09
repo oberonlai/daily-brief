@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-12-09</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-12-09（三）</a><nav class="days"><a href="2026-12-08.html">← 2026-12-08</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報（2026-12-09）</h1>
+<p>今日掃描：Trending 日／週、Search 近 3 天 stars&gt;50、近 14 天 stars&gt;1000、topic:mcp／agent、WordPress 相關，以及近 3 天有 release 的熱門專案。日榜與週榜上的 repo 建立都超過 30 天，近 14 天也沒有值得當產品來源的新大版本（多是 patch 或課程更新），已跳過。Show HN 近 3 天、分數較高的貼文網址沒有 GitHub repo。exploit／PoC、破解與星數異常的空殼 repo 不採用。WordPress 沒有達熱門門檻的新 repo，只留 1 則早期但產品形狀清楚的外掛。</p>
+<h2>1. 即時影像編輯，做成直播與客服鏡頭</h2>
+<ul>
+<li>URL：<a href="https://github.com/shengshu-ai/Vidu-S3">https://github.com/shengshu-ai/Vidu-S3</a> （建立 2026-12-07）</li>
+<li>來源重點：約 849 stars。Vidu S3 的開源推理與瀏覽器客戶端，主打人像口型／動作，以及用文字或參考圖即時改畫面，宣稱可在多張消費級 GPU 上串流 1080p。授權未標明。</li>
+<li>為什麼值得做：電商直播與線上客服要的是「鏡頭裡的人與背景能跟著話術變」，不是再訓練一個模型。開源推理出來後，缺的是開播流程與計費。</li>
+<li>產品構想：給台灣直播主與客服團隊的鏡頭工作台：上傳肖像與品牌背景，話術一換就換道具或場景，按分鐘計費。不轉售模型權重，只賣託管與導播。</li>
+<li>難度與切入點：高。先做「預錄 15 秒、換背景與道具」的離線版，確認授權可商用再碰即時串流。GPU 用現成雲，不自建機房。</li>
+</ul>
+<h2>2. Windows 上的 Agent 加速器</h2>
+<ul>
+<li>URL：<a href="https://github.com/QwinkleTee/fastsh">https://github.com/QwinkleTee/fastsh</a> （建立 2026-12-06）</li>
+<li>來源重點：約 827 stars，MIT，Rust。一支獨立 exe，讓 coding agent 在 Windows 上不必每次重開 PowerShell，也避免指令做完卻因背景行程沒關 stdout 而空等。附網頁蒸餾與 MCP。</li>
+<li>為什麼值得做：很多公司電腦鎖在 Windows，agent 慢不是模型問題，是每個工具呼叫都在付程序啟動與防毒掃描的延遲。</li>
+<li>產品構想：給不能換 Linux 的工作室「Agent 加速包」：安裝、白名單、每週延遲報告。按席位收費，核心沿用 MIT，自己做安裝器與儀表板。</li>
+<li>難度與切入點：中。先支援一種 agent（Claude Code 或 Codex）與一種殼層，量到延遲真的下降再賣。不要碰繞過公司資安政策的做法。</li>
+</ul>
+<h2>3. 程式庫瘦身，拿來報 agent 成本</h2>
+<ul>
+<li>URL：<a href="https://github.com/NVlabs/nanolize">https://github.com/NVlabs/nanolize</a> （建立 2026-12-04）</li>
+<li>來源重點：約 471 stars，Apache-2.0，NVIDIA 實驗室。把一個 repo 收成更小的版本，目標是程式約減半、選定的行為還在。給 Claude、Codex 等 agent 用，並有 MCP。</li>
+<li>為什麼值得做：接案報價現在多半估人天，客戶卻在問「讓 agent 改這包程式要燒多少 token」。瘦身前後的對照，就是一張能收費的報告。</li>
+<li>產品構想：接案前的瘦身體檢：指出可刪模組、保留的行為、預估之後每次改動的 token。報告收費，通過的專案再接維護。</li>
+<li>難度與切入點：中高。先拿 5 個自己的舊專案跑通「減碼但測試仍過」，再對外賣報告。不要承諾行為 100% 不變。</li>
+</ul>
+<h2>4. 團隊 AI 用量與產出帳本</h2>
+<ul>
+<li>URL：<a href="https://github.com/yaojingang/boss-ai">https://github.com/yaojingang/boss-ai</a> （建立 2026-12-01）</li>
+<li>來源重點：約 89 stars，Apache-2.0。把 Codex、Claude Code 的用量、任務、產出和 OKR 放在一起，可獨立部署，也支援主動回報與 MCP。</li>
+<li>為什麼值得做：一人公司還能用帳單頁；一有夥伴，就說不清 AI 花在哪個客戶、產出了什麼。這是月費，不是一次性工具。</li>
+<li>產品構想：台灣接案公司版台帳：用量對到客戶與報價，每週給負責人一頁「花了多少、交了什麼」。先只接 Claude Code 與 Codex 的本機紀錄，不上傳原始碼。</li>
+<li>難度與切入點：中。用現成專案做示範站，自己補繁中介面與「依客戶分帳」。權限先做負責人／成員兩種。</li>
+</ul>
+<h2>5. 把客服人設調到像人說話</h2>
+<ul>
+<li>URL：<a href="https://github.com/Eas00000n/persona-loop">https://github.com/Eas00000n/persona-loop</a> （建立 2026-12-06）</li>
+<li>來源重點：約 154 stars，MIT。agent skill：用真正上線的模型跑一批回覆，讓看不到人設的 reviewer 盲審，再指出是人設哪一句造成過度可愛、亂承諾或編造地址。</li>
+<li>為什麼值得做：品牌把 LINE 或官網客服交給模型後，最常翻車的不是答錯 FAQ，而是語氣不像這個人，或答應做不到的事。</li>
+<li>產品構想：人設調校服務：客戶給 20 則真實對話，跑一輪盲審，交回可上線的人設與「不能說的話」清單。按輪計費，之後每月抽樣複檢。</li>
+<li>難度與切入點：低～中。先人工標 30 則台灣客服翻車句當對照，再把迴圈包成報告。不自動改正式帳號的回覆。</li>
+</ul>
+<h2>6. 圖文輪播產線</h2>
+<ul>
+<li>URL：<a href="https://github.com/appeeky/open-slideshow">https://github.com/appeeky/open-slideshow</a> （建立 2026-12-06）</li>
+<li>來源重點：約 81 stars，MIT。coding agent 寫文案，本機渲染 TikTok 圖文與 Instagram 輪播，並把觀看、按讚帶回每一組，用來測開頭與發布時段。不自己呼叫模型。</li>
+<li>為什麼值得做：台灣商家要的是每週穩定出 3 組菜單、課程、開幕圖文，不是再訂一個剪輯訂閱。數據回流後，下一組才知道哪句開頭有用。</li>
+<li>產品構想：在地圖文月費：3 個版型（餐飲、課程、服務），agent 填文案，人審過再排程。先做 IG／Threads，不先接需要額外審核的自動發布。</li>
+<li>難度與切入點：低～中。先做渲染與審片，發布用手動。版型用自己的，不抄現成高星模板的視覺。</li>
+</ul>
+<h2>7. 【WP】外掛更新風險分數</h2>
+<ul>
+<li>URL：<a href="https://github.com/mt8/monomi">https://github.com/mt8/monomi</a> （建立 2026-12-02）</li>
+<li>來源重點：2 stars，尚早，但是今日掃到、產品形狀最清楚的 WordPress 外掛。對待更新外掛打 0–100 風險分，理由來自 changelog、版號跨度、佈景覆寫、程式 diff，以及 WordPress.org 支援區的錯誤回報。它自己也寫明這是分流提示，不是安全預測。同日其他 WP repo 不是已報過，就是星數更低或是 CVE／PoC。</li>
+<li>為什麼值得做：代管多站的人最怕「一鍵全部更新」。客戶要的是更新前一張清單：哪個可以更、哪個先備份、哪個先別動。</li>
+<li>產品構想：多站更新月報。外掛只在客戶站上算分，報告匯總到工作室後台，按站數收費。安全修補另標緊急，不跟一般風險混在一起。</li>
+<li>難度與切入點：中。先支援 10 個常見外掛的 changelog 解析，分數給人覆核後才建議更新。不要自動在正式站按更新。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
