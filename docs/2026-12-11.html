@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-12-11</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-12-11（五）</a><nav class="days"><a href="2026-12-10.html">← 2026-12-10</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報（2026-12-11）</h1>
+<p>今日掃描：Trending 日榜 12 則、週榜 19 則、Search（近 3 天 stars&gt;50、近 14 天 stars&gt;1000、MCP／agent、WordPress）、近 3 天 Show HN。日榜與週榜上的新面孔，建立日幾乎都超過 30 天；近 14 天的 release 是小版號（Elasticsearch 9.6.0、World Monitor 2.11.x、sf-skills 1.74.0），沒有當產品來源的新大版本。Show HN 近 3 天有 GitHub 連結的高分貼文是 Minimail，已在 12/10 報過。exploit／PoC、遊戲外掛、洩漏資料查詢、同日星數灌上去的 Blender 空殼與假套件不採用。</p>
+<h2>1. 說明短片做成可改的單一檔案</h2>
+<ul>
+<li>URL：<a href="https://github.com/QwenLM/Qwen-SVG">https://github.com/QwenLM/Qwen-SVG</a> （建立 2026-12-08）</li>
+<li>來源重點：掃描當下約 1,385 stars、45 forks。Qwen 官方，12/8 建立。圖、字幕與聲音寫進同一份 SVG：形狀用 path，動作用 animateTransform，聲音用量化係數再由瀏覽器裡的 JavaScript 解回。有論文、範例檔與部落格，授權欄沒有 SPDX。</li>
+<li>為什麼值得做：SaaS 的上手說明現在是一支 MP4。改一句話就要整支重渲，客戶也無法只改自己的產品名稱。他們要的是「這段可以改字、可以換聲音」，不是再學一套動畫軟體。</li>
+<li>產品構想：給產品團隊的說明短片。交一份可在瀏覽器打開的檔案：畫面、繁中字幕、旁白在同一處改。按支數收費，改字另計。權重與模型呼叫用客戶自己的額度，不轉售上游模型。</li>
+<li>難度與切入點：中高。先用三個固定版型（功能介紹、錯誤排查、價格比較）做出能改字的檔，再談聲音。沒有 SPDX 之前，只把官方範例當效果參考，不把 repo 收進閉源產品。</li>
+</ul>
+<h2>2. 結帳與額度的併發，用真程式跑出來</h2>
+<ul>
+<li>URL：<a href="https://github.com/anomalyco/tear">https://github.com/anomalyco/tear</a> （建立 2026-12-10）</li>
+<li>來源重點：掃描當下約 699 stars、15 forks、觀察者 0，MIT。anomalyco（SST 那家）在 12/10 放出的測試工具。它對真程式描述使用者能做的動作，用不同順序跑幾千次，每步檢查不變量；外部的模型與金流用替身。支援 TypeScript、Rust、Swift。星數一天內上來、觀察者仍是 0，需求還沒被證實，但說明不是空殼。</li>
+<li>為什麼值得做：訂閱 SaaS 最貴的 bug 不是畫面錯，是兩個人同時按「使用額度」或「付款成功」卻只記一次。這種問題在 staging 很少出現，上線才爆。</li>
+<li>產品構想：上線前的併發體檢。只測三條：重複扣款、額度超用、webhook 晚到。交一份最短失敗步驟，不是再賣一套測試框架。按專案收費。核心沿用 MIT，自己做這三條的場景與報告。</li>
+<li>難度與切入點：中。先接一個自己的結帳流程，能穩定重現一次重複扣款再拿去賣。不要讓它打到客戶的正式金流；金流與模型只接替身。</li>
+</ul>
+<h2>3. 把 coding agent 收成團隊共用的工廠</h2>
+<ul>
+<li>URL：<a href="https://github.com/warpdotdev/open-factory-spec">https://github.com/warpdotdev/open-factory-spec</a> （建立 2026-12-09）</li>
+<li>來源重點：掃描當下約 142 stars、7 forks，MIT。Warp 在 12/9 發的開放規格：用 Markdown 與 YAML 描述一組 agent、流程、觸發、執行環境、治理與評估，跟誰家機器在跑無關。</li>
+<li>為什麼值得做：一人用本機 agent 沒問題；一有第二個人，提示詞、權限與「什麼算做完」就散在各自的設定檔。團隊要的是同一份定義，以及每週看得到成功率，不是再裝一個編輯器。</li>
+<li>產品構想：五人以下工作室的工廠代管。一份規格，跑在你指定的 repo，每週一頁：合併了幾支、退回幾支、哪條流程在燒額度。按席位收費。規格保持可匯出，不把客戶鎖在代管裡。</li>
+<li>難度與切入點：中。先支援一種 agent、一種觸發（新 issue），並且人沒核准不能合併。評估先用「測試有沒有過」，不要先做模型打分。</li>
+</ul>
+<h2>4. 跨聊天找決定，回覆先給人看</h2>
+<ul>
+<li>URL：<a href="https://github.com/ConnectChats/ConnectChats">https://github.com/ConnectChats/ConnectChats</a> （建立 2026-12-03）</li>
+<li>來源重點：掃描當下約 194 stars、13 forks、8 位觀察者，MIT。開源 MCP：把自己的 WhatsApp、Telegram、Slack 接上 Claude、ChatGPT 或 Gemini，搜尋漏掉的決定、起草回覆。可一鍵自架，附 Postgres。上游沒有 LINE。</li>
+<li>為什麼值得做：接案的人決定散在三個聊天軟體。助理問「客戶上次說的報價是多少」，現在是人去翻。把整個聊天室交給模型又不能寄出。</li>
+<li>產品構想：核准後才送出的回覆台。模型只搜你勾過的對話、只起草，送出前要另一個人按過。按席位收費。台灣客戶要的 LINE 官方帳號另外接，不假裝上游已經有。</li>
+<li>難度與切入點：中。先做「搜尋＋起草＋送出需第二人確認」，不自動回。帳號用客戶自己的登入，不代收密碼。自架版是 MIT，代管要講清楚資料放哪。</li>
+</ul>
+<h2>5. 代理要裝的套件，先查是不是假包</h2>
+<ul>
+<li>URL：<a href="https://github.com/sahenjp/mekiki">https://github.com/sahenjp/mekiki</a> （建立 2026-12-04）</li>
+<li>來源重點：掃描當下約 131 stars、4 forks，MIT。唯讀的開源套件發現與比對：CLI、MCP、agent skill。能在 <code>npm install</code> 這類指令送出前擋住名字很像、其實是別的套件，也能拿 lockfile 做一次審計。</li>
+<li>為什麼值得做：今天掃到的熱門清單裡，有一批同日建立、星數差不多、說明像同一套模板的 repo。代理會照著這類名字去裝套件。接案公司要的是「這次安裝被擋下來」，不是事後清機器。</li>
+<li>產品構想：給工作室的安裝閘門。代理或 CI 要裝新依賴時，先對官方登錄與維護者，不像就停。每週一封「這週擋了什麼」。按 repo 數收費。比對邏輯沿用 MIT，自己做通知與例外清單。</li>
+<li>難度與切入點：低～中。先做 npm 與 pip 兩種，用一個故意打錯的套件名證明會擋。不要掃描客戶機器上的私密檔，只看即將安裝的名字與 lockfile。</li>
+</ul>
+<h2>6. 【WP】哪一頁有曝光、人卻沒留下</h2>
+<ul>
+<li>URL：<a href="https://github.com/ericsitequality/site-quality">https://github.com/ericsitequality/site-quality</a> （建立 2026-12-07）</li>
+<li>來源重點：3 stars，尚早，但是今日掃到、產品形狀最清楚的 WordPress 外掛。GPL-2.0-or-later。把過濾過機器人的停留、捲動、快速離開，和 Google Search Console 的曝光、點擊放在同一個網址列表。零 cookie、不存訪客 ID。有 500 頁 demo。同日其他 WP repo 不是已報過，就是 0 star 空殼，或明確寫「與 WordPress 無關」。</li>
+<li>為什麼值得做：客戶每個月問「搜尋有進來為什麼沒詢問」。Search Console 只看得到曝光，看不到人有沒有讀完。代理商現在是匯出兩張表再人工對。</li>
+<li>產品構想：客戶站月報。列出「有曝光、停留差」的 10 頁，每頁一句建議改標題或改首段，不替客戶按草稿或 noindex。包在維護費裡，或按站收取。外掛是 GPL，賣的是每月判讀，不把外掛收成閉源。</li>
+<li>難度與切入點：低。先接一個自己的站，對過 Search Console 的 30 天數字再拿去報價。建議裡不要寫「刪頁面」。Search Console 只用客戶自己的唯讀授權。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
