@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-12-14</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-12-14（一）</a><nav class="days"><a href="2026-12-13.html">← 2026-12-13</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報（2026-12-14）</h1>
+<p>今日掃描：Trending 日榜與週榜、Search（近 3 天 stars&gt;50、近 14 天 stars&gt;1000、近 7 天 MCP／agent／self-hosted、近 20 天 WordPress／WooCommerce）、近 3 天 Show HN（points&gt;40）。日榜與週榜上還沒報過、又在 30 天內建立的，幾乎沒有；shannon、Kronos、llmfit、blackbird、libredesk 這類老牌直接跳過。近 20 天、星數過 8 的 WordPress repo 都已報過。WPPlugins 底下大量 0 星、昨天建的外掛鏡像不當熱門。exploit／PoC、沙盒逃逸、交易機器人、多帳號額度、跨平台音樂同步、遠端控制手機、星數農場不採用。</p>
+<h2>1. 用手繪草圖找圖示，不用記名稱</h2>
+<ul>
+<li>URL：<a href="https://github.com/antfu/sketch-svg-match">https://github.com/antfu/sketch-svg-match</a> （建立 2026-12-09）</li>
+<li>來源重點：近 7 天 TypeScript Search。掃描當下 369 stars、17 forks、0 位觀察者、1 個未關 issue，MIT，約 1.4 MB。近 3 天有 release：12/10 的 v0.1.0、12/11 的 v0.1.1。README：從 Icônes 抽出的零依賴圖示比對，瀏覽器與 Worker 都能跑。官網徽章在 README，我沒有打開 npm 下載數。0 位觀察者，星數先當熱度。</li>
+<li>為什麼值得做：改版時工程師記得的是「那個斜線信封」，不是圖示庫裡的名字。現在是開圖庫一頁頁滑，或叫模型重畫一顆，下一版又對不齊。</li>
+<li>產品構想：給小型產品與主題作者的圖示搜尋。上傳一筆草圖或一張截圖，回現有圖庫裡最接近的幾顆，並標出哪一顆的描邊差最多。按圖庫數量收費。不代畫品牌主標，只在客戶已有的 SVG 裡找。</li>
+<li>難度與切入點：低～中。先拿自己產品的 50 顆圖示，用手繪對三次，能把對的那顆排進前三再賣。MIT 可以包進服務。WordPress 區塊的圖示選擇器可以當第一個接點，但這則不是 WP 外掛。</li>
+</ul>
+<h2>2. 客戶交來的檔案，要能指出某一句從哪來</h2>
+<ul>
+<li>URL：<a href="https://github.com/gogoymh/ontology-anything">https://github.com/gogoymh/ontology-anything</a> （建立 2026-12-06）</li>
+<li>來源重點：近 14 天 MCP 主題 Search。掃描當下 534 stars、68 forks、2 位觀察者、0 個未關 issue，Apache-2.0，約 47 MB。12/13 有 v0.1.0。README：把文字、文件、圖片、聲音、影片抽成帶出處的實體與關係，一個無狀態的 Rust 服務，有 HTTP 與 gRPC。README 給了 <code>ontology-anything extract examples/mixed/ --offline</code>。我沒有跑過，也沒有核對基準測試。星數和觀察者差很多，fork 是 68，先分開看。</li>
+<li>為什麼值得做：接案時客戶把合約、聊天匯出、簡報丟過來，三週後問「這句報價是誰說的」。現在答案在某個人的模型對話裡，換一台電腦就沒了。</li>
+<li>產品構想：給接案工作室的交件櫃。檔案留在客戶自己的磁碟，你賣的是「這一個事實對得回哪一份檔、哪一頁」。按專案收費。不把客戶檔案送去你的模型帳號訓練，也不把抽出的人名做成可搜的第二份名冊拿去賣。</li>
+<li>難度與切入點：中。先用自己的一份日曆和一份聊天匯出跑 README 的離線例子，能指出三個事實的出處再報價。Apache-2.0 可以包進服務。觀察者只有 2，上線前再看一週星數是不是還在。</li>
+</ul>
+<h2>3. 遠端 agent 斷線，不要每人一條 SSH</h2>
+<ul>
+<li>URL：<a href="https://github.com/BasisResearch/mosshi">https://github.com/BasisResearch/mosshi</a> （建立 2026-12-12）</li>
+<li>來源重點：近 3 天新建、星數過 40。掃描當下 41 stars、1 fork、0 位觀察者、0 個未關 issue，Apache-2.0。尚無 release。README：給會跑很久的 coding agent 用的 SSH 替代。工作階段留在伺服器，筆電睡眠或換網路後用位移接回去；README 寫四十個忙碌工作階段大約十分之一秒恢復，SSH 要三到五秒。這是 README 的測量，我沒有重測。連不上時退回一般 SSH。</li>
+<li>為什麼值得做：一個人同時看多台遠端機器上的 agent。筆電一合上，每條 SSH 一起斷，剛打的那句可能丟了，或重試時送兩次。</li>
+<li>產品構想：給已經有自己機器的工作室的工作階段面板。只接你有權限的主機，顯示哪個 agent 還在跑、斷線後從哪裡接回。按席位收費。不做「幫你連進別人的伺服器」，也不代管客戶的 SSH 金鑰。</li>
+<li>難度與切入點：中高。先在自己的兩台機器上斷一次網路，確認同一句不會送兩次，再拿去報價。0 觀察者、1 fork，只借流程，不寫進合約當已上線的產品。</li>
+</ul>
+<h2>4. 畫面改版用別的模型打分，退步就還原</h2>
+<ul>
+<li>URL：<a href="https://github.com/amElnagdy/design-hillclimb">https://github.com/amElnagdy/design-hillclimb</a> （建立 2026-12-12）</li>
+<li>來源重點：近 3 天新建。掃描當下 47 stars、3 forks、0 位觀察者、0 個未關 issue，MIT。尚無 release。README：一輪一輪改一個畫面。coding agent 截圖，其他廠商的模型只看截圖和簡短說明來打分，改差了就還原。預設四輪。也有只出報告、不改檔的模式。用的是你已經在付的模型訂閱。</li>
+<li>為什麼值得做：SaaS 改一頁設定，模型常把自己的改動說成更好。設計師不在的那週，沒有人拿改前改後對過。</li>
+<li>產品構想：給小型產品的改版審稿。上傳改前改後的截圖，回一份「哪一輪退步、建議停在哪一輪」。按畫面收費。不代做品牌，也不把客戶的畫面拿去訓練。</li>
+<li>難度與切入點：低～中。先拿自己的一個設定頁跑一輪「只出報告」，能指出一個真的更難掃的表格再賣。MIT 可以包進服務。0 觀察者，星數先不當需求。</li>
+</ul>
+<h2>5. 一張角色圖，在瀏覽器裡做成會動的立繪</h2>
+<ul>
+<li>URL：<a href="https://github.com/lobehub/lobe-live2d-editor">https://github.com/lobehub/lobe-live2d-editor</a> （建立 2026-12-09）</li>
+<li>來源重點：近 7 天 TypeScript Search。掃描當下 75 stars、8 forks、0 位觀察者、5 個未關 issue，MIT。尚無 release。README：上傳一張 PNG 或 JPG，在瀏覽器裡拆層、建網格、綁定，讓它眨眼、轉頭、頭髮晃動。WebGL2，不靠 Cubism SDK，沒有後端、沒有 API key。README 寫上傳不離開瀏覽器。後面有一節 AI 拆層，我沒有讀完，不把「AI 那一步也一定在本機」寫成已核對。</li>
+<li>為什麼值得做：課程、角色站、客服立繪要會動，Cubism 的授權和桌面軟體把小型創作者擋在外面。他們要的是一張圖先動起來，不是一套動畫產線。</li>
+<li>產品構想：給個人創作者的立繪試做。上傳一張自己有權使用的圖，瀏覽器裡預覽呼吸和轉頭，滿意再下載。按張收費。不收「用別人的角色圖來做」的單，也不代管成可搜的臉庫。</li>
+<li>難度與切入點：中。先用一張自己畫的圖跑過，眨眼和轉頭在桌面瀏覽器看得到，再報價。MIT 可以包進服務。Cubism 的檔案格式不要假裝相容，除非你自己測過。</li>
+</ul>
+<h2>6. 發文要花點數，而不是無限灌水</h2>
+<ul>
+<li>URL：<a href="https://github.com/antirez/macchinazero">https://github.com/antirez/macchinazero</a> （建立 2026-12-11）</li>
+<li>來源重點：近 7 天 Go Search。掃描當下 87 stars、8 forks、2 位觀察者、13 個未關 issue，MIT。尚無 release。README：義大利黑客社群的連結與討論站 macchinazero.com。可以追蹤社群、補看長串的新回覆，發文、投票、開社群要花 streetcred。Go 在伺服器上渲染 HTML，一個二進位包進模板和 Lua，資料庫只有 Redis。</li>
+<li>為什麼值得做：免費留言板很快被灌水。付月費又把只想偶爾貼一則的人擋掉。他們要的是「發文有成本，但不是信用卡」。</li>
+<li>產品構想：給一個小圈的連結討論站。讀免費，發文和開板要花點數，點數來自被別人覺得有用，而不是買來的。按站收費，包含備份與垃圾文處理。不做成可轉售的點數，也不把會員名單拿去對廣告。</li>
+<li>難度與切入點：中。先在自己的一個主題用 Redis 跑起來，發一則要扣點、沒點數就發不出去，再邀請十個人。MIT 可以改。這是社群軟體，不是交易機器人。</li>
+</ul>
+<h2>7. 【WP】舊 iPad 掛在牆上，看今天的店</h2>
+<ul>
+<li>URL：<a href="https://github.com/hzqtc/glance">https://github.com/hzqtc/glance</a> （建立 2026-11-21）</li>
+<li>來源重點：Show HN（2026-12-12，約 107 分）加上 GitHub。掃描當下 72 stars、18 forks、0 位觀察者、1 個未關 issue，沒有授權條款，repo 建立未滿 30 天。README：給 iPad mini 2（iOS 12）掛牆用的 PWA，Go 後端只用語標準庫，可以放區網或 Vercel。畫面有天氣、日曆、RSS、相片。沒有 WooCommerce。作者另有付費的 iPad App，這則不把那個 App 當開源。</li>
+<li>為什麼值得做：實體店或接案工作室有一台淘汰的 iPad。他們要看的是今天的訂單、預約、哪一筆貨到了，不是再申請一台新螢幕。</li>
+<li>產品構想：給 WooCommerce 店的牆面看板。只讀今天的訂單狀態、取貨時段和低庫存，舊 iPad 全螢幕開著。按店收費。訂單內容不另外存一份可搜的紀錄，iPad 遺失就撤掉那一把唯讀金鑰。</li>
+<li>難度與切入點：中。Glance 沒有商店畫面，這則賣的是同一種「舊裝置全螢幕、重新整理也不爆」的做法，不是把它的天氣頁改個名。沒有授權條款，不要直接改它的程式來賣；自己寫看板，只借「iOS 12 也能掛一整天」這個已被 Show HN 驗證的限制。先在自己的測試店用唯讀金鑰跑一天。</li>
+</ul>
+<h2>8. 【WP】長文兩端對齊，不要一行一個大洞</h2>
+<ul>
+<li>URL：<a href="https://github.com/aidenybai/fast-justify">https://github.com/aidenybai/fast-justify</a> （建立 2026-12-10）</li>
+<li>來源重點：近 7 天 TypeScript Search。掃描當下 102 stars、1 fork、1 位觀察者、0 個未關 issue，MIT，近 3 天有 release（12/11 的 0.0.6 與 0.0.7）。README：瀏覽器的 <code>text-align: justify</code> 一行一行排，所以有的空隙特別大。它用 TeX 的 Knuth–Plass，一次決定整段的斷行，回傳每一行的字距。示範站 fast-justify.aidenybai.com，範例是英文 Lora。我沒有核對中文斷行。</li>
+<li>為什麼值得做：長文型 WordPress 主題把內文設成兩端對齊，中英文混排時一行一個大洞。讀者以為是排版壞了，其實是瀏覽器只看一行。</li>
+<li>產品構想：給長文主題的排版外掛。只處理文章內文，標題不動。客戶貼一篇自己的中英混排稿，你回「哪些行的空隙過大、套上之後還在不在」。按站收費。不改客戶的正文用字。</li>
+<li>難度與切入點：低～中。先用一篇繁體中文加英文專有名詞的文章跑示範站的同一套演算法，斷行沒有把一個詞切成兩半，再做成區塊。1 fork、1 位觀察者，先當函式庫，不當已有人付款的需求。MIT 可以包進外掛。中文沒測過之前，不要寫「支援繁體」。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
