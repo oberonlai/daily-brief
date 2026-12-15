@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日外部資訊 2026-12-16</title>
+<link rel="stylesheet" href="style.css"></head><body><main><header class="site"><a href="index.html">每日外部資訊｜2026-12-16（三）</a><nav class="days"><a href="2026-12-15.html">← 2026-12-15</a><a href="index.html">全部日期</a></nav></header><div class="toc"><a href="#github">GitHub 熱門 × 產品點子</a></div><section class="src" id="github"><h2 class="src-title">GitHub 熱門 × 產品點子</h2><h1>GitHub 熱門 × WP／SaaS idea 早報（2026-12-16）</h1>
+<p>今日掃描：Trending 日榜與週榜、Search（近 3 天 stars&gt;50、近 14 天 stars&gt;1000、近 7 天 MCP／agent／self-hosted、WordPress）、近 3 天 Show HN（points&gt;50）。日榜與週榜上還沒報過、又在 30 天內建立的，沒有；hyperframes、context-mode、LangBot、hermes-agent、superpowers 已報過。rusty-teams 建立於 2026-10-07，今天只有 nightly，不當新大版本。近 14 天星數過 1000 的新 repo 都已報過。同一天出現多個「OpenAI Skydive 替代品」，星數和觀察者差一個數量級以上的不採用（freefall 6147 星、7 位觀察者；opensky、icode-dive、DeskDive 同一批）。exploit／PoC、紅隊代理、鍵盤側錄、模型越獄、成人內容、人臉替換、0-day 研究、一批同一天建立的人臉檢查 WordPress 外掛，不採用。</p>
+<h2>1. 語音操作電腦，但模型與畫面留在自己機器上</h2>
+<ul>
+<li>URL：<a href="https://github.com/EschatiaLabs/localdive">https://github.com/EschatiaLabs/localdive</a> （建立 2026-12-15）</li>
+<li>來源重點：近 3 天 Search，同題還有多個 repo，這則是其中觀察者相對高的一則。掃描當下 179 stars、9 位觀察者、22 forks、49 個未關 issue，Apache-2.0，Python，約 2.3 MB。描述寫本機語音與點擊，決策、指向、聽寫、語音可以拆開用。官網欄位是 localdive.mertkayacs.com，我沒有打開，也沒有裝。49 個未關 issue 對一天大的專案偏多，先當討論熱度，不當穩定度。</li>
+<li>為什麼值得做：接案工作室要把螢幕交給雲端代理，客戶合約常常不允許。要的是「這台電腦上的操作能重做」，不是再買一個會把畫面送出去的訂閱。</li>
+<li>產品構想：給已有自己機器的工作室的安裝與驗收。只接客戶自己的專案機，每次操作留一份本機紀錄：說了什麼、點了哪裡、有沒有改檔。按機器數收費。不代管客戶的模型金鑰，也不把螢幕錄影送去訓練別人的模型。</li>
+<li>難度與切入點：中高。先在自己的一台機器上完成「打開文件、改一行、存檔」，紀錄對得上再報價。Apache-2.0 可以包進服務。同一天的其他 Skydive 替代品先不要寫進報價比較表。</li>
+</ul>
+<h2>2. 程式審查要寫明沒證明到哪裡</h2>
+<ul>
+<li>URL：<a href="https://github.com/facebookresearch/code-proof">https://github.com/facebookresearch/code-proof</a> （建立 2026-12-09）</li>
+<li>來源重點：近 7 天 agent Search。組織 facebookresearch 建立於 2016-01-28、公開 repo 約 1510 個，這則不是個人冒名。掃描當下 198 stars、0 位觀察者、16 forks、1 個未關 issue，語言欄是 Lean，約 3.8 MB。授權欄是 NOASSERTION，我沒有打開 LICENSE。README：用 Lean 4 找 bug，並在有限範圍裡證明沒有；breeze 路徑只編碼少數函式、把化簡記在 LEDGER.md、再把反例放回真實程式跑。同一段寫明，沒有寫清路徑、定理範圍和沒檢查的部分，就不能說 verified 或 guaranteed。我沒有跑。</li>
+<li>為什麼值得做：外包程式的驗收報告常寫「已測試」，但沒說沒測到哪裡。客戶要的是能拿去跟業主解釋的界限，不是一句保證。</li>
+<li>產品構想：給已有程式可交的工作室的審查櫃台。每一份報告只寫三件事：查了哪些函式、反例有沒有在真實程式重現、沒查的部分。按審查次數收費。不把客戶的程式留來訓練別的客戶的模型，也不把「已驗證」寫進合約。</li>
+<li>難度與切入點：高。先拿自己的一個小函式跑 README 的 breeze 路徑，反例能在真實程式重現再報價。授權沒打開之前，不要包進付費二進位。0 位觀察者，星數先分開看。</li>
+</ul>
+<h2>3. 室內掃描留在事務所，再出可改的模型</h2>
+<ul>
+<li>URL：<a href="https://github.com/Bochyn/LiDAR-to-CAD">https://github.com/Bochyn/LiDAR-to-CAD</a> （建立 2026-12-13）</li>
+<li>來源重點：近 3 天 agent skill Search。掃描當下 86 stars、2 位觀察者、7 forks、0 個未關 issue，MIT，Python，約 4.0 MB。README：手機掃一個房間，代理做一頁能在瀏覽器打開的私有頁，點窗、門或插座可看照片與尺寸，並建可編輯的 Rhino 或 Blender 模型。README 有 v1.0.0 的範例房下載連結，我沒有下載，也沒有對過尺寸。</li>
+<li>為什麼值得做：裝修與室內案要把點雲上傳到別人的平台，業主合約常常不允許。助理要的是「這面牆差幾公分」，不是再買一套 BIM。</li>
+<li>產品構想：給已有手機光達的事務所的本機建模。掃描不離開那台電腦，交出的是客戶能在 Rhino 或 Blender 裡改的檔，加上一頁只在事務所內打開的對照頁。按案收費。不代管業主的掃描，也不把樓層名稱送出辦公室。</li>
+<li>難度與切入點：中高。先用 README 的範例房對三個尺寸，再拿自己的一個房間掃一次，對得上再報價。MIT 可以包進服務。2 位觀察者比今天多數新 repo 高，但仍是 3 天大的 skill，不要寫成已量產的測量儀器。</li>
+</ul>
+<h2>4. 在地店家的地圖排名熱圖，金鑰客戶自備</h2>
+<ul>
+<li>URL：<a href="https://github.com/BennettBlackCode/heatmapseo">https://github.com/BennettBlackCode/heatmapseo</a> （建立 2026-12-10）</li>
+<li>來源重點：近 7 天 self-hosted／SaaS Search。掃描當下 42 stars、0 位觀察者、11 forks、0 個未關 issue，AGPL-3.0，TypeScript，約 21.6 MB。描述寫給代理商的在地 SEO：Google 地圖地理網格排名、白牌報告，金鑰自備。官網欄位是 heatmapseo.com，我沒有打開，也沒有跑一次網格。</li>
+<li>為什麼值得做：在地店家每個月問「我在地圖上排第幾」，代理商現在是手動截圖。客戶站多半是 WordPress，但這個 repo 本身不是外掛。</li>
+<li>產品構想：給已經在管在地店家站的代理商的月報。每個店一張熱圖，金鑰用客戶自己的，報告可換上代理商的名字。按店數收費。不代管客戶的 Google 金鑰。AGPL-3.0：若你改了程式再幫人代管，修改要依授權公開，不要做成閉源的託管版。</li>
+<li>難度與切入點：中。先用自己的一個店、自己的金鑰跑一張網格，熱圖上的點能對到你手動查的三個位置再報價。0 位觀察者，上線前再看一週有沒有人在回 issue。</li>
+</ul>
+<h2>5. 技術文章的配圖，留下可編輯的原檔</h2>
+<ul>
+<li>URL：<a href="https://github.com/Snailclimb/xg-tech-diagrams">https://github.com/Snailclimb/xg-tech-diagrams</a> （建立 2026-12-13）</li>
+<li>來源重點：近 3 天 agent skill Search。掃描當下 53 stars、0 位觀察者、3 forks、0 個未關 issue，MIT，Python，約 60 MB（含樣圖資產）。README 自稱作者是 JavaGuide 的小 G，我沒有核對帳號。兩個 skill：要視覺插圖的需要生圖模型；要事後改的產出可編輯的 draw.io。官網欄位是 draw.javaguide.cn，我沒有打開，也沒有生過一張圖。</li>
+<li>為什麼值得做：內容站和課程每週要配架構圖。生圖模型交出的是點陣圖，下一版改一個方塊就要重畫。</li>
+<li>產品構想：給已有技術文的站的配圖櫃台。同一題先出一張可放進文章的圖，再留一份 draw.io，改字不用重畫。按圖收費。不把客戶未公開的架構送去訓練別人的模型。</li>
+<li>難度與切入點：中。先拿自己的一篇舊文畫一張，draw.io 能打開、改一個方塊、再匯出，能改再報價。MIT 可以包進服務。0 位觀察者，樣圖多不代表有人在用。</li>
+</ul>
+<h2>6. 發文前先標出會被看成導流的句子</h2>
+<ul>
+<li>URL：<a href="https://github.com/oil-oil/xhs-check">https://github.com/oil-oil/xhs-check</a> （建立 2026-12-14）</li>
+<li>來源重點：近 3 天 agent skill Search。掃描當下 125 stars、0 位觀察者、8 forks、0 個未關 issue，MIT，約 170 KB。README：發前檢查字幕、錄屏、標題、簡介和封面，指出時間碼和改法，並寫明判斷依據是平台明文、作者觀察，還是你自己的帳號資料。它不剪片、不代發，也不預言平台會怎麼分發。我沒有跑。</li>
+<li>為什麼值得做：創作者跨發到小紅書，常在成片後才被判成導流或硬廣。要改的是那一句口播，不是再買一套排程工具。</li>
+<li>產品構想：給已經在發短片的創作者的發前檢查。只吃最終成片的字幕與畫面文字，標出「加微信、邀請碼、站外註冊」這類組合，不改你的稿。按片收費。不代管帳號，也不把成片留來訓練別的客戶的模型。</li>
+<li>難度與切入點：中低。先拿自己的一條已發布短片跑過，它標出的三處你能指出原文再報價。MIT 可以包進服務。125 星對 0 位觀察者，熱度先分開看。它檢查的是小紅書規則，不要寫成 Threads 或 IG 也適用。</li>
+</ul>
+<h2>7. 【WP】安全外掛先在測試站跑，不要當已上線的防火牆</h2>
+<ul>
+<li>URL：<a href="https://github.com/softileo/wp-security-pack">https://github.com/softileo/wp-security-pack</a> （建立 2026-12-14）</li>
+<li>來源重點：近 7 天 WordPress Search。不是熱門：掃描當下 6 stars、1 位觀察者、0 forks、0 個未關 issue，GPL-2.0，約 629 KB。官網欄位是 softileo.com。README 寫防火牆、惡意程式掃描、兩步驟登入、登入保護、REST API 與漏洞檢查、郵件報告。同一段寫 4.0.0 只做過獨立自動測試，還沒在真實主機交叉測過，截圖是範例資料。我沒有安裝。同一天還有一批星數 13、forks 約 12、0 位觀察者的人臉檢查外掛，不採用。</li>
+<li>為什麼值得做：小型 WordPress 站要的是「這個外掛本月有沒有掃到未更新」，不是再裝一套沒人看的後台。</li>
+<li>產品構想：給已有多個小站的人的月報。先只在測試站裝，報告寫三行：未更新的外掛、登入失敗有沒有變多、掃描有沒有跑完。按站數收費。不把客戶的檔案送出主機，也不把這則 6 星外掛寫成已可擋攻擊的防火牆。</li>
+<li>難度與切入點：中。先在自己的一個測試站裝 README 的 ZIP，後台能打開、掃描能跑完，再決定要不要報價。GPL-2.0 可以包進服務。沒在真實主機測過的部分不要寫進合約。</li>
+</ul></section>
+<footer>由 Grok Bot 每日自動彙整外部資訊。時間皆為台北時間。</footer></main></body></html>
